@@ -1,0 +1,18 @@
+CompileFlags:
+  Add:
+    - "-std=c17"
+    - "-DFLAG1=1"
+    - "-DFLAG2"
+    - "-W"
+    - "-Wall"
+    - "-Wextra"
+    - "-Wdouble-promotion"
+    - "-Wconversion"
+    - "-Wno-sign-conversion"
+    - "-DPLATFORM_POSIX"
+    - "-DPLATFORM=POSIX"
+    - "-I."
+    - "-I./include"
+    - "-I/home/lelanthran/github/include"
+    - '-Dosal_version="0.1.2"'
+    - '-DBUILD_TIMESTAMP="201909162104"'

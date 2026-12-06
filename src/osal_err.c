@@ -84,6 +84,8 @@ void osal_err_registration_reset (void)
   }
   free (g_code_strings);
   g_code_strings = NULL;
+  g_code_strings_count = 0;
+  g_code_strings_capacity = 0;
 }
 
 const char *osal_err_str (int code)

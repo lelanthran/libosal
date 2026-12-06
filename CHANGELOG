@@ -1,7 +1,12 @@
 =============================================
 0.0.4 - ???
 
+# Features
+
 1. osal_error added, because so many projects require error reporting.
+2. osal_bbuf_t added. Allows very large buffers to be captured to disk.
+
+
 
 =============================================
 0.0.2 - Sat 05 Dec 2026 14:07:31 SAST
@@ -9,5 +14,5 @@
 # Features
 1. Contains linux-tested timer, thread and ccq module.
 
-# BUGS:
+# BUGFIXES:
 1. Thread bugfix with acquire semantics.
